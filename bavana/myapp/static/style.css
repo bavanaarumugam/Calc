@@ -1,0 +1,36 @@
+
+
+body {
+    background-color:grey ;
+    text-align: center;
+    font-family: Arial;
+    margin-top: 100px;
+}
+
+.container {
+    background-color:lightgray;
+    width: 250px;
+    padding: 20px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+#screen {
+    width: 220px;
+    height: 35px;
+    font-size: 20px;
+    text-align: right;
+}
+
+button {
+    width: 45px;
+    height: 40px;
+    font-size: 18px;
+    border-radius: 5px;
+    background-color: pink;
+    border-color:black;
+}
+
+button:hover {
+    background-color:red;
+}
